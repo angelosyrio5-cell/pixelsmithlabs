@@ -1,0 +1,222 @@
+<h2><img src="tab.png" width="500" heght="50"></h2>
+<h2><a href="index.html">Home</a></h2>
+<h1>Tab confing.yml in 1.21.8 verson!!!</h1>
+
+
+<h3>header-footer:</h3>
+<h3>  enabled: true</h3>
+<h3>  designs:</h3>
+<h3>    world-world1:</h3>
+<h3>      display-condition: '%world%=world1'</h3>
+<h3>      header:</h3>
+<h3>      - an example of world with custom</h3>
+<h3>      footer:</h3>
+<h3>      - header/footer and prefix/suffix</h3>
+<h3>    world-world2;world3:</h3>
+<h3>      display-condition: '%world%=world2|%world%=world3'</h3>
+<h3>      header:</h3>
+<h3>      - This is a shared header for</h3>
+<h3>      - world2 and world3</h3>
+<h3>      footer: []</h3>
+<h3>    server-server1:</h3>
+<h3>      display-condition: '%server%=server1'</h3>
+<h3>      header:</h3>
+<h3>      - an example of server with custom header</h3>
+<h3>      footer: []</h3>
+<h3>    default:</h3>
+<h3>      display-condition: '%world%!=disabledworld'</h3>
+<h3>      header:</h3>
+<h3>      - '#5DE2E7&m                                                &f'</h3>
+<h3>      - "%animation:Welcome%"</h3>
+<h3>      - ''</h3>
+<h3>      footer:</h3>
+<h3>      - '&2Ping: %ping%'</h3>
+<h3>      - '&4/discord /rtp /spawn -2'</h3>
+<h3>      - '#5DE2E7&m                                                &f'</h3>
+<h3>tablist-name-formatting:</h3>
+<h3>  enabled: true</h3>
+<h3>  disable-condition: '%world%=disabledworld'</h3>
+<h3>scoreboard-teams:</h3>
+<h3>  enabled: true</h3>
+<h3>  enable-collision: true</h3>
+<h3>  invisible-nametags: false</h3>
+<h3>  sorting-types:</h3>
+<h3>  - GROUPS:owner,admin,mod,helper,builder,vip,default</h3>
+<h3>  - PLACEHOLDER_A_TO_Z:%player%</h3>
+<h3>  case-sensitive-sorting: true</h3>
+<h3>  can-see-friendly-invisibles: false</h3>
+<h3>  disable-condition: '%world%=disabledworld'</h3>
+<h3>playerlist-objective:</h3>
+<h3>  enabled: true</h3>
+<h3>  value: '%ping%'</h3>
+<h3>  fancy-value: '&7Ping: %ping%'</h3>
+<h3>  title: TAB</h3>
+<h3>  render-type: INTEGER</h3>
+<h3>  disable-condition: '%world%=disabledworld'</h3>
+<h3>belowname-objective:</h3>
+<h3>  enabled: false</h3>
+<h3>  value: '%health%'</h3>
+<h3>  title: '&cHealth'</h3>
+<h3>  fancy-value: '&c%health%'</h3>
+<h3>  fancy-value-default: NPC</h3>
+<h3>  disable-condition: '%world%=disabledworld'</h3>
+<h3>prevent-spectator-effect:</h3>
+<h3>  enabled: false</h3>
+<h3>bossbar:</h3>
+<h3>  enabled: false</h3>
+<h3>  toggle-command: /bossbar</h3>
+<h3>  remember-toggle-choice: false</h3>
+<h3>  hidden-by-default: false</h3>
+<h3>  bars:</h3>
+<h3>    ServerInfo:</h3>
+<h3>      style: PROGRESS</h3>
+<h3>      color: '%animation:barcolors%'</h3>
+<h3>      progress: '100'</h3>
+<h3>      text: '&fWebsite: &bwww.domain.com'</h3>
+<h3>scoreboard:</h3>
+<h3>  enabled: true</h3>
+<h3>  toggle-command: /sb
+<h3>  remember-toggle-choice: false</h3>
+<h3>  hidden-by-default: false</h3>
+<h3>  use-numbers: true</h3>
+<h3>  static-number: 0</h3>
+<h3>  delay-on-join-milliseconds: 0</h3>
+<h3>  scoreboards:</h3>
+<h3>    scoreboard-1.20.3+:</h3>
+<h3>      title: "%animation:Welcome%"</h3>
+<h3>      display-condition: '%player-version-id%>=765;%bedrock%=false'</h3>
+<h3>      lines:</h3>
+<h3>      - '#5DE2E7&m                       &f'</h3>
+<h3>      - '%luckperms_prefix%'</h3>
+<h3>      - '&a&l$ &fᴍᴏɴᴇʏ &a%vault_eco_balance_formatted%'</h3>
+<h3>      - '&c🗡 &fᴋɪʟʟꜱ &c%statistic_player_kills%'</h3>
+<h3>      - '&6☠ &fᴅᴇᴀᴛʜꜱ &6%statistic_deaths%'</h3>
+<h3>      - '&e⌚ &fᴘʟᴀʏᴛɪᴍᴇ &e%statistic_time_played:days%d %statistic_time_played:hours%h'</h3>
+<h3>      - '&#0083FF🪓 &fᴛᴇᴀᴍꜱ &d%betterteams_name%'</h3>
+<h3>      - '#5DE2E7&m                       &f'</h3>
+<h3>      - '&7Europe(&c%ping%&7)'</h3>
+<h3>layout:</h3>
+<h3>  enabled: false</h3>
+<h3>  direction: COLUMNS</h3>
+<h3>  default-skin: mineskin:383747683</h3>
+<h3>  enable-remaining-players-text: true</h3>
+<h3>  remaining-players-text: '... and %s more'</h3>
+<h3>  empty-slot-ping-value: 1000</h3>
+<h3>  layouts:</h3>
+<h3>    default:</h3>
+<h3>      fixed-slots:</h3>
+<h3>      - '1|&3Website&f:'</h3>
+<h3>      - 2|&bmyserver.net</h3>
+<h3>      - '3|&8&m                       '</h3>
+<h3>      - '4|&3Name&f:'</h3>
+<h3>      - 5|&b%player%</h3>
+<h3>      - '7|&3Rank&f:'</h3>
+<h3>      - '8|Rank: %group%'</h3>
+<h3>      - '10|&3World&f:'</h3>
+<h3>      - 11|&b%world%</h3>
+<h3>      - '13|&3Time&f:'</h3>
+<h3>      - 14|&b%time%</h3>
+<h3>      - '21|&3Teamspeak&f:'</h3>
+<h3>      - 22|&bts.myserver.net</h3>
+<h3>      - '23|&8&m                       '</h3>
+<h3>      - '41|&3Store&f:'</h3>
+<h3>      - 42|&bshop.myserver.net</h3>
+<h3>      - '43|&8&m                       '</h3>
+<h3>      groups:</h3>
+<h3>        staff:</h3>
+<h3>          condition: permission:tab.staff</h3>
+<h3>          slots:</h3>
+<h3>          - 24-40</h3>
+<h3>        players:</h3>
+<h3>          slots:</h3>
+<h3>          - 44-80</h3>
+<h3>ping-spoof:</h3>
+<h3>  enabled: false</h3>
+<h3>  value: 0</h3>
+<h3>placeholders:</h3>
+<h3>  date-format: dd.MM.yyyy</h3>
+<h3>  time-format: '[HH:mm:ss / h:mm a]'</h3>
+<h3>  time-offset: 0</h3>
+<h3>  register-tab-expansion: false</h3>
+<h3>placeholder-output-replacements:</h3>
+<h3>  '%essentials_vanished%':</h3>
+<h3>    'yes': '&7| Vanished'</h3>
+<h3>    'no': ''</h3>
+<h3>conditions:</h3>
+<h3>  nick:</h3>
+<h3>    conditions:</h3>
+<h3>    - '%player%=%essentials_nickname%'</h3>
+<h3>    true: '%player%'</h3>
+<h3>    false: ~%essentials_nickname%</h3>
+<h3>placeholder-refresh-intervals:</h3>
+<h3>  default-refresh-interval: 500</h3>
+<h3>  '%server_uptime%': 1000</h3>
+<h3>  '%server_tps_1_colored%': 1000</h3>
+<h3>  '%server_unique-joins%': 5000</h3>
+<h3>  '%player_health%': 200</h3>
+<h3>  '%player_ping%': 1000</h3>
+<h3>  '%vault_prefix%': 1000</h3>
+<h3>  '%rel_factionsuuid_relation_color%': 1000</h3>
+<h3>assign-groups-by-permissions: false</h3>
+<h3>primary-group-finding-list:</h3>
+<h3>- Owner</h3>
+<h3>- Admin</h3>
+<h3>- Mod</h3>
+<h3>- Helper</h3>
+<h3>- default</h3>
+<h3>permission-refresh-interval: 1000</h3>
+<h3>debug: false</h3>
+<h3>mysql:</h3>
+<h3>  enabled: false</h3>
+<h3>  host: 127.0.0.1</h3>
+<h3>  port: 3306</h3>
+<h3>  database: tab</h3>
+<h3>  username: user</h3>
+<h3>  password: password</h3>
+<h3>  useSSL: true</h3>
+<h3>proxy-support:</h3>
+<h3>  enabled: true</h3>
+<h3>  type: PLUGIN</h3>
+<h3>  plugin:</h3>
+<h3>    name: RedisBungee</h3>
+<h3>  redis:</h3>
+<h3>    url: redis://:password@localhost:6379/0</h3>
+<h3>  rabbitmq:</h3>
+<h3>    exchange: plugin</h3>
+<h3>    url: amqp://guest:guest@localhost:5672/%2F</h3>
+<h3>per-world-playerlist:</h3>
+<h3>  enabled: false</h3>
+<h3>  allow-bypass-permission: false</h3>
+<h3>  ignore-effect-in-worlds:</h3>
+<h3>  - ignoredworld</h3>
+<h3>  - build</h3>
+<h3>  shared-playerlist-world-groups:</h3>
+<h3>    lobby:</h3>
+<h3>    - lobby1</h3>
+<h3>    - lobby2</h3>
+<h3>    minigames:</h3>
+<h3>    - paintball</h3>
+<h3>    - bedwars</h3>
+<h3>compensate-for-packetevents-bug: false</h3>
+<h3>global-playerlist:</h3>
+<h3>  enabled: false</h3>
+<h3>  display-others-as-spectators: false</h3>
+<h3>  display-vanished-players-as-spectators: true</h3>
+<h3>  isolate-unlisted-servers: false</h3>
+<h3>  update-latency: false</h3>
+<h3>  spy-servers:</h3>
+<h3>  - spyserver1</h3>
+<h3>  - spyserver2</h3>
+<h3>  server-groups:</h3>
+<h3>    lobbies:</h3>
+<h3>    - lobby1</h3>
+<h3>    - lobby2</h3>
+<h3>    group2:</h3>
+<h3>    - server1</h3>
+<h3>    - server2</h3>
+<h3>use-bukkit-permissions-manager: false</h3>
+<h3>use-online-uuid-in-tablist: true</h3>
+<h3>config-version: 2</h3>
+<h3>components:</h3>
+<h3>  minimessage-support: true</h3>
+<h3>  disable-shadow-for-heads: true</h3>
